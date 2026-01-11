@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GitHub Profile Viewer</h1>
+        <div class="search-container">
+            <input type="text" id="username" placeholder="Enter GitHub username" />
+            <button id="search-btn">Search</button>
+        </div>
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+        <div id="error" class="error hidden"></div>
+        <div id="profile" class="profile hidden">
+            <div class="profile-card">
+                <img id="avatar" src="" alt="Avatar" />
+                <div class="profile-info">
+                    <h2 id="name"></h2>
+                    <p id="bio"></p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number" id="followers"></span>
+                            <span class="stat-label">Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="following"></span>
+                            <span class="stat-label">Following</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="repos"></span>
+                            <span class="stat-label">Repos</span>
+                        </div>
+                    </div>
+                    <a id="profile-link" href="" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div id="repos-section" class="repos-section hidden">
+            <h3>Repositories</h3>
+            <div id="repos" class="repos"></div>
+        </div>
+        <div id="followers-section" class="followers-section hidden">
+            <h3>Followers</h3>
+            <div id="followers-list" class="followers"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
